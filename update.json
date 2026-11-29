@@ -1,0 +1,13 @@
+{
+  "version": "1.1.0",
+  "notes": "Two-finger zoom in books. Spin and Teams open beside the book and the video. 8 science games for plants and animals. Updates from inside the app.",
+  "android": {
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.1.0/WorldsKeyBoard-1.1.0.apk",
+    "sha256": "ba39a67e1047feae8cc305a39360676c357cb836c7ddbdfc08de5b260e5b07f4"
+  },
+  "windows": {
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.1.0/WorldsKeyBoard-Setup-1.1.0.exe",
+    "sha256": "3f865e0d6eb7cf06a1ae480034001d0dc437fae7dbfb9156315e1ef5b6ef684f"
+  },
+  "signature": "gDf5sgaOFgo4CJATog7PoI9Nv+HgkiNKZv30Y+wzYyZeeMhWmADzU+lXuSKYwY2NeJFzJ9fTZc4ZZTTKZk1ABQ=="
+}
