@@ -1,13 +1,13 @@
 {
-  "version": "1.1.0",
-  "notes": "Two-finger zoom in books. Spin and Teams open beside the book and the video. 8 science games for plants and animals. Updates from inside the app.",
+  "version": "1.2.0",
+  "notes": "Excel import works with files from Claude and school systems, in Arabic and English. New lesson 6 games: Seed Lab, Photosynthesis Factory, Plants and Air Lab. A quiz for every science lesson. Games page by level and lesson.",
   "android": {
-    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.1.0/WorldsKeyBoard-1.1.0.apk",
-    "sha256": "ba39a67e1047feae8cc305a39360676c357cb836c7ddbdfc08de5b260e5b07f4"
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.2.0/WorldsKeyBoard-1.2.0.apk",
+    "sha256": "a0652654fe8ba3187d15eee4f2844b9b72bd3987eae44e690af5ff063e3bc5a0"
   },
   "windows": {
-    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.1.0/WorldsKeyBoard-Setup-1.1.0.exe",
-    "sha256": "3f865e0d6eb7cf06a1ae480034001d0dc437fae7dbfb9156315e1ef5b6ef684f"
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.2.0/WorldsKeyBoard-Setup-1.2.0.exe",
+    "sha256": "b2857a3e015f2a62129b7e940aad0c36e1d34e83bbd7cde8c385eb0ae2d518ea"
   },
-  "signature": "gDf5sgaOFgo4CJATog7PoI9Nv+HgkiNKZv30Y+wzYyZeeMhWmADzU+lXuSKYwY2NeJFzJ9fTZc4ZZTTKZk1ABQ=="
+  "signature": "9ycR2CYTHNaZV458nnDYmlNwCknQPTzmXZjykX3XOuOIDPClxBOuX6p0rbJ/ud1/dsTU5H/icnxqEcUJFHq/Bw=="
 }
