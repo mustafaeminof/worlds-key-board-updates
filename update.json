@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
-  "notes": "Excel import works with files from Claude and school systems, in Arabic and English. New lesson 6 games: Seed Lab, Photosynthesis Factory, Plants and Air Lab. A quiz for every science lesson. Games page by level and lesson.",
+  "version": "1.3.0",
+  "notes": "New Results button beside every lesson, book and video. Games for every science lesson. English, Maths, Computer and Soroban games for Grades 1 to 6, with a real abacus.",
   "android": {
-    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.2.0/WorldsKeyBoard-1.2.0.apk",
-    "sha256": "a0652654fe8ba3187d15eee4f2844b9b72bd3987eae44e690af5ff063e3bc5a0"
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.3.0/WorldsKeyBoard-1.3.0.apk",
+    "sha256": "57a9f33d1fef046faf47447f4194972f47d1a4d7703676a571ff3bfedec7fa5c"
   },
   "windows": {
-    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.2.0/WorldsKeyBoard-Setup-1.2.0.exe",
-    "sha256": "b2857a3e015f2a62129b7e940aad0c36e1d34e83bbd7cde8c385eb0ae2d518ea"
+    "url": "https://github.com/mustafaeminof/worlds-key-board-updates/releases/download/v1.3.0/WorldsKeyBoard-Setup-1.3.0.exe",
+    "sha256": "c98c52f2234e8ffe49807438b429c5f225d252c24599a6d169020486699e72f6"
   },
-  "signature": "9ycR2CYTHNaZV458nnDYmlNwCknQPTzmXZjykX3XOuOIDPClxBOuX6p0rbJ/ud1/dsTU5H/icnxqEcUJFHq/Bw=="
+  "signature": "78f+YRAAqFHHQk5Uxqza4xbZ16ZQeumDZ7kVkeY91mVzb6dnclRU0ASFZqeGisMxK26KQcuyF5OrKQ+eFdekDw=="
 }
